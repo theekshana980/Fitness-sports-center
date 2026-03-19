@@ -1,0 +1,3487 @@
+.gym,
+.gym * {
+  box-sizing: border-box;
+}
+.gym {
+  background: var(--neutralsandbackground-neturals-baseblack, #111111);
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  align-items: center;
+  justify-content: center;
+  height: 6424px;
+  position: relative;
+}
+.gym .hero-section {
+  padding: 35px 125px 35px 125px;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 844px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .rectangle-52 {
+  background: #000000;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px;
+  opacity: 0.58;
+  width: 2050px;
+  height: 1124px;
+  position: absolute;
+  left: -18px;
+  top: -18.5px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  aspect-ratio: 2050/1124;
+}
+.gym .frame-274 {
+  display: flex;
+  flex-direction: row;
+  gap: 398px;
+  align-items: center;
+  justify-content: center;
+  width: 1248px;
+  height: 87px;
+  position: absolute;
+  left: 651px;
+  top: 40px;
+}
+.gym .frame-178 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .home {
+  color: var(--neutralsandbackground-neturals-basewhite, #ffffff);
+  text-align: left;
+  font-family: var(
+    --body-semibold-semibold-18-font-family,
+    "Rubik-SemiBold",
+    sans-serif
+  );
+  font-size: var(--body-semibold-semibold-18-font-size, 18px);
+  line-height: var(--body-semibold-semibold-18-line-height, 140%);
+  letter-spacing: var(--body-semibold-semibold-18-letter-spacing, 0.2px);
+  font-weight: var(--body-semibold-semibold-18-font-weight, 600);
+  position: relative;
+}
+.gym .about {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-16-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-16-font-size, 16px);
+  line-height: var(--body-medium-medium-16-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-16-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-16-font-weight, 500);
+  position: relative;
+}
+.gym .services {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-16-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-16-font-size, 16px);
+  line-height: var(--body-medium-medium-16-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-16-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-16-font-weight, 500);
+  position: relative;
+}
+.gym .contact {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-16-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-16-font-size, 16px);
+  line-height: var(--body-medium-medium-16-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-16-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-16-font-weight, 500);
+  position: relative;
+}
+.gym .frame-273 {
+  background: #d9a414;
+  border-radius: 8px;
+  padding: 10px 24px 10px 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .join-now {
+  color: var(--neutralsandbackground-neturals-neutral-color-1000, #212121);
+  text-align: left;
+  font-family: var(
+    --body-semibold-semibold-14-font-family,
+    "Rubik-SemiBold",
+    sans-serif
+  );
+  font-size: var(--body-semibold-semibold-14-font-size, 14px);
+  line-height: var(--body-semibold-semibold-14-line-height, 140%);
+  letter-spacing: var(--body-semibold-semibold-14-letter-spacing, 0.2px);
+  font-weight: var(--body-semibold-semibold-14-font-weight, 600);
+  position: relative;
+}
+.gym .ellipse-12 {
+  border-radius: 50%;
+  width: 101px;
+  height: 95px;
+  position: absolute;
+  left: 85px;
+  top: 47px;
+  object-fit: cover;
+}
+.gym .rectangle-51 {
+  background: #ffffff;
+  border-radius: 180px;
+  border-style: solid;
+  border-color: #f3e5e5;
+  border-width: 1px;
+  opacity: 0.1;
+  width: 1080px;
+  height: 1080px;
+  position: absolute;
+  left: 1932.26px;
+  top: -338px;
+  transform-origin: 0 0;
+  transform: rotate(46.643deg) scale(1, 1);
+}
+.gym .frame-278 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-64px, 64px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 512px;
+  position: absolute;
+  left: 70px;
+  top: calc(50% - 140px);
+}
+.gym .frame-275 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24px, 24px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .unleashyourpower {
+  text-align: left;
+  font-family: "Rubik-Bold", sans-serif;
+  font-size: 72px;
+  line-height: 110%;
+  font-weight: 700;
+  position: relative;
+  align-self: stretch;
+}
+.unleashyourpower-span {
+  color: var(--neutralsandbackground-neturals-neutral-color-400, #e0e0e0);
+}
+.unleashyourpower-span2 {
+  color: #d9a414;
+}
+.gym
+  .welcome-to-fitness-sports-center-state-of-the-art-equipment-expert-trainers-and-a-community-that-pushes-you-beyond-limits-est-2023 {
+  color: var(--neutralsandbackground-neturals-neutral-color-500, #bdbdbd);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-20-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-20-font-size, 20px);
+  line-height: var(--body-regular-regular-20-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-20-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-20-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .frame-277 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32px, 32px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 131px;
+  position: relative;
+}
+.gym .frame-276 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  align-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-86 {
+  background: #d9a414;
+  border-radius: 8px;
+  padding: 12px 24px 12px 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .get-started {
+  color: var(--neutralsandbackground-neturals-neutral-color-1000, #212121);
+  text-align: left;
+  font-family: var(
+    --body-semibold-semibold-14-font-family,
+    "Rubik-SemiBold",
+    sans-serif
+  );
+  font-size: var(--body-semibold-semibold-14-font-size, 14px);
+  line-height: var(--body-semibold-semibold-14-line-height, 140%);
+  letter-spacing: var(--body-semibold-semibold-14-letter-spacing, 0.2px);
+  font-weight: var(--body-semibold-semibold-14-font-weight, 600);
+  position: relative;
+}
+.gym .frame-87 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .twitter-1 {
+  flex-shrink: 0;
+  width: 18.56px;
+  height: 18.56px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .clip-path-group {
+  height: auto;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.gym .facebook-1 {
+  flex-shrink: 0;
+  width: 18.56px;
+  height: 18.56px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .clip-path-group2 {
+  height: auto;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.gym .instagram-1 {
+  flex-shrink: 0;
+  width: 18.56px;
+  height: 18.56px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .clip-path-group3 {
+  height: auto;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.gym .stats {
+  background: #000000;
+  padding: 48px 180px 48px 180px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+  overflow: hidden;
+}
+.gym .frame-103 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .years-of-service {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-14-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-14-font-size, 14px);
+  line-height: var(--body-medium-medium-14-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-14-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-14-font-weight, 500);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym ._5 {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(--heading-heading-3-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-3-font-size, 32px);
+  line-height: var(--heading-heading-3-line-height, 110%);
+  font-weight: var(--heading-heading-3-font-weight, 700);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym .frame-104 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .certified-trainers {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-14-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-14-font-size, 14px);
+  line-height: var(--body-medium-medium-14-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-14-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-14-font-weight, 500);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym ._10 {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(--heading-heading-3-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-3-font-size, 32px);
+  line-height: var(--heading-heading-3-line-height, 110%);
+  font-weight: var(--heading-heading-3-font-weight, 700);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym .frame-106 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .happy-members {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-14-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-14-font-size, 14px);
+  line-height: var(--body-medium-medium-14-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-14-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-14-font-weight, 500);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym ._786 {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(--heading-heading-3-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-3-font-size, 32px);
+  line-height: var(--heading-heading-3-line-height, 110%);
+  font-weight: var(--heading-heading-3-font-weight, 700);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym .frame-105 {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .customer-satisfaction {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-14-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-14-font-size, 14px);
+  line-height: var(--body-medium-medium-14-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-14-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-14-font-weight, 500);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym ._95 {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(--heading-heading-3-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-3-font-size, 32px);
+  line-height: var(--heading-heading-3-line-height, 110%);
+  font-weight: var(--heading-heading-3-font-weight, 700);
+  position: relative;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.gym .about-section {
+  background: #000000;
+  padding: 35px 125px 35px 125px;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 850px;
+  position: relative;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0);
+  overflow: hidden;
+}
+.gym .frame-301 {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 1386.05px;
+  position: absolute;
+  left: 50%;
+  translate: -50% -50%;
+  top: 50%;
+}
+.gym .frame-180 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .why-choose-us {
+  color: #d9a414;
+  text-align: center;
+  font-family: var(--heading-heading-1-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-1-font-size, 48px);
+  line-height: var(--heading-heading-1-line-height, 110%);
+  font-weight: var(--heading-heading-1-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.gym
+  .exercise-is-defined-as-any-physical-activity-that-makes-your-muscles-work-and-requires-your-body-to-burn-calories {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: center;
+  font-family: var(
+    --body-regular-regular-24-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-24-font-size, 24px);
+  line-height: var(--body-regular-regular-24-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-24-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-24-font-weight, 400);
+  position: relative;
+  width: 704px;
+}
+.gym .frame-300 {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  align-items: center;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-281 {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+  align-items: flex-end;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: flex-end;
+  flex-shrink: 0;
+  width: 764px;
+  position: relative;
+}
+.gym .frame-195 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .group-21 {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  position: static;
+}
+.gym .rectangle-32 {
+  background: var(--neutralsandbackground-neturals-neutral-color-900, #424242);
+  border-radius: 100px;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .equipment-gym-03 {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  overflow: visible;
+}
+.gym .frame-194 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .improved-physical-health {
+  color: var(--neutralsandbackground-neturals-neutral-color-900, #424242);
+  text-align: left;
+  font-family: var(
+    --body-medium-meduim-24-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-meduim-24-font-size, 24px);
+  line-height: var(--body-medium-meduim-24-line-height, 140%);
+  letter-spacing: var(--body-medium-meduim-24-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-meduim-24-font-weight, 500);
+  opacity: 0.9;
+  position: relative;
+}
+.gym
+  .regular-exercise-can-lead-to-enhanced-cardiovascular-health-stronger-muscles-and-bones-improved-flexibility-and-increased-endurance {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-18-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-18-font-size, 18px);
+  line-height: var(--body-regular-regular-18-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-18-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-18-font-weight, 400);
+  position: relative;
+  width: 269px;
+}
+.gym .frame-196 {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .group-24 {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  position: static;
+}
+.gym .award-02 {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  overflow: visible;
+}
+.gym .enhanced-mental-health {
+  color: var(--neutralsandbackground-neturals-neutral-color-900, #424242);
+  text-align: left;
+  font-family: var(
+    --body-medium-meduim-24-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-meduim-24-font-size, 24px);
+  line-height: var(--body-medium-meduim-24-line-height, 140%);
+  letter-spacing: var(--body-medium-meduim-24-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-meduim-24-font-weight, 500);
+  opacity: 0.9;
+  position: relative;
+}
+.gym
+  .exercise-releases-endorphins-often-referred-to-as-the-feel-good-hormones-which-can-elevate-mood-and-reduce-feelings-of-stress {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-18-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-18-font-size, 18px);
+  line-height: var(--body-regular-regular-18-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-18-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-18-font-weight, 400);
+  position: relative;
+  width: 269px;
+}
+.gym .group-23 {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  position: static;
+}
+.gym .yoga-mat {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  overflow: visible;
+}
+.gym .increased-energy-levels {
+  color: var(--neutralsandbackground-neturals-neutral-color-900, #424242);
+  text-align: left;
+  font-family: var(
+    --body-medium-meduim-24-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-meduim-24-font-size, 24px);
+  line-height: var(--body-medium-meduim-24-line-height, 140%);
+  letter-spacing: var(--body-medium-meduim-24-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-meduim-24-font-weight, 500);
+  opacity: 0.9;
+  position: relative;
+}
+.gym
+  .regular-physical-activity-improves-blood-circulation-and-oxygen-delivery-to-the-body-resulting-in-increased-energy-levels-and-reduced-fatigue {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-18-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-18-font-size, 18px);
+  line-height: var(--body-regular-regular-18-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-18-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-18-font-weight, 400);
+  position: relative;
+  width: 269px;
+}
+.gym .frame-193 {
+  display: flex;
+  flex-direction: row;
+  gap: 25.05px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  transform-origin: 0 0;
+  transform: none !important;
+  flex-direction: row-reverse !important;
+}
+.gym .rectangle-30 {
+  border-radius: 16px;
+  flex-shrink: 0;
+  width: 284.49px;
+  height: 410px;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .frame-192 {
+  opacity: 1 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 25.05px;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .rectangle-302 {
+  border-radius: 16px;
+  flex: 1;
+  width: 264.52px;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .rectangle-31 {
+  border-radius: 16px;
+  flex: 1;
+  width: 264.52px;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .rectangle-53 {
+  background: #d9a414;
+  width: 32px;
+  height: 577px;
+  position: absolute;
+  left: 217.15px;
+  top: 208px;
+  transform-origin: 0 0;
+  transform: rotate(36deg) scale(1, 1);
+}
+.gym .rectangle-54 {
+  background: #d9d9d9;
+  opacity: 0.74;
+  width: 32px;
+  height: 577px;
+  position: absolute;
+  left: 191.15px;
+  top: 333px;
+  transform-origin: 0 0;
+  transform: rotate(36deg) scale(1, 1);
+}
+.gym .rectangle-55 {
+  background: #424242;
+  width: 31.03px;
+  height: 87.79px;
+  position: absolute;
+  left: 295.6px;
+  top: 208px;
+  transform-origin: 0 0;
+  transform: rotate(36deg) scale(1, 1);
+}
+.gym .our-program {
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.gym .frame-282 {
+  display: flex;
+  flex-direction: row;
+  gap: 80px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 1386.05px;
+  position: relative;
+}
+.gym .group-36 {
+  flex-shrink: 0;
+  width: 570px;
+  height: 350px;
+  position: static;
+}
+.gym .rectangle-34 {
+  border-radius: 20px;
+  width: 200px;
+  height: 350px;
+  position: absolute;
+  left: 67.03px;
+  top: 0px;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .rectangle-35 {
+  border-radius: 20px;
+  width: 350px;
+  height: 350px;
+  position: absolute;
+  left: 287.03px;
+  top: 0px;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .frame-280 {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-1802 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24px, 24px);
+  align-items: flex-start;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .are-you-looking-for-a-mentor {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: center;
+  font-family: var(
+    --body-regular-regular-24-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-24-font-size, 24px);
+  line-height: var(--body-regular-regular-24-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-24-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-24-font-weight, 400);
+  position: relative;
+}
+.gym .coaches {
+  color: #fbf6f3;
+  text-align: center;
+  font-family: "Rubik-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  position: relative;
+}
+.gym
+  .stronger-version-of-yourself-we-are-dedicated-to-empowering-you-on-this-transformative-journey-with-our-state-of-the-art-facilities-regardless-of-your-fitness-level-or-goals {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-20-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-20-font-size, 20px);
+  line-height: var(--body-regular-regular-20-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-20-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-20-font-weight, 400);
+  position: relative;
+  width: 602px;
+}
+.gym .frame-862 {
+  background: var(--neutralsandbackground-neturals-neutral-color-1000, #212121);
+  border-radius: 8px;
+  padding: 12px 24px 12px 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .explore-more {
+  color: #d9a414;
+  text-align: left;
+  font-family: var(
+    --body-semibold-semibold-14-font-family,
+    "Rubik-SemiBold",
+    sans-serif
+  );
+  font-size: var(--body-semibold-semibold-14-font-size, 14px);
+  line-height: var(--body-semibold-semibold-14-line-height, 140%);
+  letter-spacing: var(--body-semibold-semibold-14-letter-spacing, 0.2px);
+  font-weight: var(--body-semibold-semibold-14-font-weight, 600);
+  position: relative;
+}
+.gym .our-trainers {
+  background: #111111;
+  padding: 74px 562px 100px 452px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  overflow: hidden;
+}
+.gym .frame-283 {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-1803 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .meet-our-trainers {
+  color: #ffffff;
+  text-align: center;
+  font-family: var(--heading-heading-1-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-1-font-size, 48px);
+  line-height: var(--heading-heading-1-line-height, 110%);
+  font-weight: var(--heading-heading-1-font-weight, 700);
+  position: relative;
+  align-self: stretch;
+}
+.gym
+  .lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et {
+  color: var(--neutralsandbackground-neturals-neutral-color-600, #9e9e9e);
+  text-align: center;
+  font-family: var(
+    --body-regular-regular-24-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-24-font-size, 24px);
+  line-height: var(--body-regular-regular-24-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-24-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-24-font-weight, 400);
+  position: relative;
+  width: 648px;
+}
+.gym .frame-284 {
+  opacity: 0.9;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 1062px;
+  position: relative;
+}
+.gym .frame {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 288px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .frame2 {
+  border-radius: 12px;
+  align-self: stretch;
+  flex-shrink: 0;
+  width: 220px;
+  position: relative;
+  overflow: hidden;
+  object-fit: cover;
+}
+.gym .frame3 {
+  border-radius: 12px;
+  align-self: stretch;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  object-fit: cover;
+}
+.gym .services-section {
+  padding: 120px 244px 120px 244px;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 850px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .rectangle-56 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.14) 11.803888529539108%,
+    rgba(217, 164, 20, 0.14) 90.11436104774475%
+  );
+  opacity: 0.14;
+  width: 1971px;
+  height: 861px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .frame-299 {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 1430px;
+  position: absolute;
+  left: 50%;
+  translate: -50% -50%;
+  top: 50%;
+}
+.gym .frame-288 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .pricing-plan {
+  color: #ffffff;
+  text-align: center;
+  font-family: var(
+    --body-regular-regular-24-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-24-font-size, 24px);
+  line-height: var(--body-regular-regular-24-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-24-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-24-font-weight, 400);
+  position: relative;
+}
+.gym .join-today {
+  color: #d9a414;
+  text-align: center;
+  font-family: "Rubik-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+.gym .frame-287 {
+  background: #d9a414;
+  border-radius: 16px;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 202px;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+}
+.gym .frame-286 {
+  padding: 8px 10px 8px 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .monthly {
+  color: #424242;
+  text-align: left;
+  font-family: "Signika-SemiBold", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  position: relative;
+}
+.gym .frame-285 {
+  background: #212121;
+  border-radius: 12px;
+  padding: 8px 20px 8px 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .yearly {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Signika-SemiBold", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  position: relative;
+}
+.gym .frame-298 {
+  display: flex;
+  flex-direction: row;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-294 {
+  background: #ffffff;
+  border-radius: 16px;
+  border-style: solid;
+  border-color: #f5f5f5;
+  border-width: 1px;
+  padding: 28px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 412px;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+}
+.gym .frame-292 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32px, 32px);
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-216 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-215 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .beginner-plan {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-16-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-16-font-size, 16px);
+  line-height: var(--body-medium-medium-16-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-16-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-16-font-weight, 500);
+  position: relative;
+}
+.gym .frame-289 {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .rs-2000 {
+  color: #424242;
+  text-align: left;
+  font-family: var(--heading-heading-2-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-2-font-size, 40px);
+  line-height: var(--heading-heading-2-line-height, 110%);
+  font-weight: var(--heading-heading-2-font-weight, 700);
+  opacity: 0.9;
+  position: relative;
+}
+.gym .frame-290 {
+  padding: 4px 0px 4px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 71px;
+  position: relative;
+}
+.gym .month {
+  color: #424242;
+  text-align: left;
+  font-family: var(
+    --body-semibold-semibold-18-font-family,
+    "Rubik-SemiBold",
+    sans-serif
+  );
+  font-size: var(--body-semibold-semibold-18-font-size, 18px);
+  line-height: var(--body-semibold-semibold-18-line-height, 140%);
+  letter-spacing: var(--body-semibold-semibold-18-letter-spacing, 0.2px);
+  font-weight: var(--body-semibold-semibold-18-font-weight, 600);
+  opacity: 0.9;
+  position: relative;
+  flex: 1;
+}
+.gym
+  .flexible-membership-options-designed-to-help-you-reach-your-fitness-goals-no-matter-where-you-are-in-your-journey {
+  color: #9e9e9e;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-14-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-14-font-size, 14px);
+  line-height: var(--body-regular-regular-14-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-14-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-14-font-weight, 400);
+  position: relative;
+  width: 344px;
+}
+.gym .frame-291 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 245px;
+  position: relative;
+}
+.gym .frame-217 {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-46 {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .ellipse-5 {
+  background: #121212;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .tick-02 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .locker-room-shower-access {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .frame-221 {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .tick-022 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .access-to-all-standard-gym-equipment {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .frame-218 {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .tick-023 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym ._1-free-fitness-assessment {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .frame-220 {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .tick-024 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .basic-workout-orientation {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .frame-293 {
+  background: #212121;
+  border-radius: 15px;
+  padding: 17px 129px 17px 129px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 60px;
+  position: relative;
+}
+.gym .choose-plan {
+  color: #ffffff;
+  text-align: center;
+  font-family: var(--body-bold-bold-20-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--body-bold-bold-20-font-size, 20px);
+  line-height: var(--body-bold-bold-20-line-height, 140%);
+  letter-spacing: var(--body-bold-bold-20-letter-spacing, 0.2px);
+  font-weight: var(--body-bold-bold-20-font-weight, 700);
+  position: relative;
+}
+.gym .frame-295 {
+  background: #d9a414;
+  border-radius: 16px;
+  border-style: solid;
+  border-color: #111111;
+  border-width: 1px;
+  padding: 28px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 412px;
+  height: 514px;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+}
+.gym .standard-plan {
+  color: #fafafa;
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-16-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-16-font-size, 16px);
+  line-height: var(--body-medium-medium-16-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-16-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-16-font-weight, 500);
+  position: relative;
+}
+.gym .rs-3000 {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(--heading-heading-2-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-2-font-size, 40px);
+  line-height: var(--heading-heading-2-line-height, 110%);
+  font-weight: var(--heading-heading-2-font-weight, 700);
+  opacity: 0.9;
+  position: relative;
+}
+.gym .month2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --body-semibold-semibold-18-font-family,
+    "Rubik-SemiBold",
+    sans-serif
+  );
+  font-size: var(--body-semibold-semibold-18-font-size, 18px);
+  line-height: var(--body-semibold-semibold-18-line-height, 140%);
+  letter-spacing: var(--body-semibold-semibold-18-letter-spacing, 0.2px);
+  font-weight: var(--body-semibold-semibold-18-font-weight, 600);
+  opacity: 0.9;
+  position: relative;
+  flex: 1;
+}
+.gym
+  .select-the-perfect-plan-that-fits-your-lifestyle-and-start-your-transformation-today {
+  color: #111111;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-14-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-14-font-size, 14px);
+  line-height: var(--body-regular-regular-14-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-14-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-14-font-weight, 400);
+  position: relative;
+  width: 344px;
+}
+.gym .ellipse-52 {
+  background: #fafafa;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .tick-025 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .all-beginner-plan-features-included {
+  color: #fafafa;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .tick-026 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .access-to-group-fitness-classes {
+  color: #fafafa;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .frame-222 {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .tick-027 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .personalized-workout-schedule {
+  color: #fafafa;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .tick-028 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym ._24-7-gym-access {
+  color: #fafafa;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .tick-029 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .swimming-pool-access {
+  color: #fafafa;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .frame-2932 {
+  background: #424242;
+  border-radius: 15px;
+  padding: 17px 129px 17px 129px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 60px;
+  position: relative;
+}
+.gym .frame-297 {
+  background: #ffffff;
+  border-radius: 16px;
+  border-style: solid;
+  border-color: #f5f5f5;
+  border-width: 1px;
+  padding: 28px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 412px;
+  height: 514px;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+}
+.gym .premium-plan {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-16-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-16-font-size, 16px);
+  line-height: var(--body-medium-medium-16-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-16-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-16-font-weight, 500);
+  position: relative;
+}
+.gym .rs-5000 {
+  color: #424242;
+  text-align: left;
+  font-family: var(--heading-heading-2-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--heading-heading-2-font-size, 40px);
+  line-height: var(--heading-heading-2-line-height, 110%);
+  font-weight: var(--heading-heading-2-font-weight, 700);
+  opacity: 0.9;
+  position: relative;
+}
+.gym
+  .affordable-and-transparent-pricing-with-no-hidden-fees-all-the-tools-you-need-to-stay-fit {
+  color: #9e9e9e;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-14-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-14-font-size, 14px);
+  line-height: var(--body-regular-regular-14-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-14-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-14-font-weight, 400);
+  position: relative;
+  width: 344px;
+}
+.gym .tick-0210 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .all-standard-plan-features-included {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .frame-223 {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .tick-0211 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .one-on-one-personal-training {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .tick-0212 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .customized-nutrition-diet-plan {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .tick-0213 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .steam-sauna-bath-access {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .tick-0214 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .monthly-progress-tracking-report {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .tick-0215 {
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  overflow: visible;
+}
+.gym .exclusive-gym-merchandise {
+  color: #121212;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+}
+.gym .opinions {
+  background: #000000;
+  padding: 120px 244px 120px 244px;
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 749px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .frame-2992 {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 1430px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: calc(50% - 276.5px);
+}
+.gym .reviews {
+  color: #d9a414;
+  text-align: center;
+  font-family: var(
+    --body-regular-regular-24-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-24-font-size, 24px);
+  line-height: var(--body-regular-regular-24-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-24-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-24-font-weight, 400);
+  position: relative;
+}
+.gym .your-opinions {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Rubik-Bold", sans-serif;
+  font-size: 48px;
+  line-height: 110%;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+.gym .your-opinions2 {
+  color: var(--neutralsandbackground-neturals-basewhite, #ffffff);
+  text-align: left;
+  font-family: var(--body-bold-bold-16-font-family, "Rubik-Bold", sans-serif);
+  font-size: var(--body-bold-bold-16-font-size, 16px);
+  line-height: var(--body-bold-bold-16-line-height, 140%);
+  letter-spacing: var(--body-bold-bold-16-letter-spacing, 0.2px);
+  font-weight: var(--body-bold-bold-16-font-weight, 700);
+  position: relative;
+}
+.gym .frame-225 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .group-51 {
+  flex-shrink: 0;
+  width: 435px;
+  height: 335px;
+  position: static;
+}
+.gym .ellipse-7 {
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  width: 160px;
+  height: 160px;
+  position: absolute;
+  left: 0px;
+  top: 18.5px;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .ellipse-6 {
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  left: 285px;
+  top: 183.5px;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .ellipse-8 {
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  width: 180px;
+  height: 180px;
+  position: absolute;
+  left: 91px;
+  top: 173.5px;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .ellipse-9 {
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  width: 120px;
+  height: 120px;
+  position: absolute;
+  left: 240px;
+  top: 53.5px;
+  box-shadow: var(
+    --shadow-light-mode-xl-box-shadow,
+    0px 8px 24px 0px rgba(58, 53, 65, 0.2)
+  );
+  object-fit: cover;
+}
+.gym .group-58 {
+  flex-shrink: 0;
+  width: 879px;
+  height: 372px;
+  position: static;
+}
+.gym .frame-302 {
+  padding: 0px 24px 0px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 827.78px;
+  position: absolute;
+  left: 551px;
+  top: 54px;
+}
+.gym .frame-224 {
+  padding: 20px 0px 20px 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25),
+    0px 4px 4px 0px rgba(0, 0, 0, 0.25), 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+.gym .frame-55 {
+  background: #d9a414;
+  border-radius: 24px;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  padding: 28px 24px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xs-box-shadow,
+    0px 2px 4px 0px rgba(58, 53, 65, 0.14)
+  );
+}
+.gym .frame-2232 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .frame-303 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .sadun-dilshan {
+  color: #121212;
+  text-align: left;
+  font-family: "Rubik-SemiBold", sans-serif;
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: 600;
+  opacity: 0.9;
+  position: relative;
+}
+.gym .frame-239 {
+  opacity: 0.8;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+.gym
+  .lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-sed-do-eiusmod-tempor-incididunt-ut-labore-et-dolore-magna-aliqua-ut-enim-ad-minim-veniam-quis-nostrud-exercitation-ullamco-laboris-nisi-ut-aliquip-ex-ea-commodo-consequat {
+  color: #111111;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-14-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-14-font-size, 14px);
+  line-height: var(--body-regular-regular-14-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-14-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-14-font-weight, 400);
+  opacity: 0.8;
+  position: relative;
+  width: 435px;
+}
+.gym .frame-56 {
+  background: #d9a414;
+  border-radius: 24px;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  padding: 28px 24px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xs-box-shadow,
+    0px 2px 4px 0px rgba(58, 53, 65, 0.14)
+  );
+}
+.gym .chamith-kavinda {
+  color: #121212;
+  text-align: left;
+  font-family: "Rubik-SemiBold", sans-serif;
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: 600;
+  opacity: 0.9;
+  position: relative;
+}
+.gym .frame-2392 {
+  opacity: 0.8;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+.gym .frame-57 {
+  background: #d9a414;
+  border-radius: 24px;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 1px;
+  padding: 28px 24px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow: var(
+    --shadow-light-mode-xs-box-shadow,
+    0px 2px 4px 0px rgba(58, 53, 65, 0.14)
+  );
+}
+.gym .kerry-rohan {
+  color: #121212;
+  text-align: left;
+  font-family: "Rubik-SemiBold", sans-serif;
+  font-size: 24px;
+  line-height: 120%;
+  font-weight: 600;
+  opacity: 0.9;
+  position: relative;
+}
+.gym .frame-2393 {
+  opacity: 0.8;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  height: auto;
+  position: relative;
+  overflow: visible;
+}
+.gym .frame-2222 {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .group-52 {
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  position: static;
+}
+.gym .ellipse-10 {
+  background: #d9a414;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .group-522 {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  overflow: visible;
+}
+.gym .group-53 {
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  position: static;
+}
+.gym .ellipse-102 {
+  background: #424242;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #d9a414;
+  border-width: 2px;
+  opacity: 0.8;
+  width: 45px;
+  height: 45px;
+  position: absolute;
+  left: 100px;
+  top: 0px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+}
+.gym .group-523 {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  left: 93px;
+  top: 8px;
+  overflow: visible;
+}
+.gym .rectangle-44 {
+  background: linear-gradient(
+    92.75deg,
+    rgba(17, 17, 17, 0) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  width: 235.99px;
+  height: 360px;
+  position: absolute;
+  left: 1194.01px;
+  top: 0px;
+}
+.gym .services-section2 {
+  background: #111111;
+  padding: 96px 65px 96px 65px;
+  align-self: stretch;
+  flex-shrink: 0;
+  display: grid;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  grid-template-rows: repeat(1, fit-content(100%));
+}
+.gym .container {
+  padding: 0px 32px 0px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  width: 1583px;
+  position: relative;
+  grid-column: 1 / span 1;
+  grid-row: 1 / span 1;
+}
+.gym .container2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym .container3 {
+  flex-shrink: 0;
+  width: 576px;
+  height: 608px;
+  position: relative;
+}
+.gym .heading {
+  padding: 10px 0px 10px 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 755px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .get-in {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 51px;
+  line-height: 60px;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .span {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 864px;
+  height: 32px;
+  position: relative;
+}
+.gym .touch {
+  color: #d4a017;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 51px;
+  line-height: 60px;
+  font-weight: 400;
+  position: relative;
+  width: 828px;
+  height: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .paragraph {
+  width: 448px;
+  height: 84px;
+  position: absolute;
+  left: 0px;
+  top: 84px;
+}
+.gym .ready-to-unleash-your-power-have-questions-about {
+  color: #9ca3af;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15.300000190734863px;
+  line-height: 28px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 2px;
+  width: 436.14px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .our-plans-or-facility-drop-us-a-message-and-our-team {
+  color: #9ca3af;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15.300000190734863px;
+  line-height: 28px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 30px;
+  width: 447.56px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .will-get-back-to-you-within-24-hours {
+  color: #9ca3af;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15.300000190734863px;
+  line-height: 28px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 58px;
+  width: 295.48px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .container4 {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 888px;
+  position: absolute;
+  left: 0px;
+  top: 208.5px;
+}
+.gym .container5 {
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 88px;
+  position: relative;
+}
+.gym .container6 {
+  background: rgba(26, 26, 26, 0.5);
+  border-radius: 9999px;
+  border-style: solid;
+  border-color: rgba(212, 160, 23, 0.1);
+  border-width: 1px;
+  padding: 17px;
+  width: 58px;
+  height: 58px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .container7 {
+  background: rgba(212, 160, 23, 0);
+  border-radius: 9999px;
+  width: 56px;
+  height: 56px;
+  position: absolute;
+  left: 1px;
+  top: 1px;
+  filter: blur(6px);
+}
+.gym .frame4 {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 17px;
+  top: 17px;
+  overflow: visible;
+}
+.gym .container8 {
+  padding: 4px 0px 0px 0px;
+  width: 340px;
+  height: 88px;
+  position: absolute;
+  left: 78px;
+  top: 0px;
+}
+.gym .heading2 {
+  display: grid;
+  gap: 10px;
+  position: absolute;
+  left: 0px;
+  top: 4px;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  grid-template-rows: repeat(1, minmax(0, 1fr));
+}
+.gym .location {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20.399999618530273px;
+  line-height: 32px;
+  font-weight: 400;
+  position: relative;
+  width: 144px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  grid-column: 1 / span 1;
+  grid-row: 1 / span 1;
+}
+.gym .paragraph2 {
+  width: 175.67px;
+  height: 48px;
+  position: absolute;
+  left: 0px;
+  top: 40px;
+}
+.gym ._123-iron-avenue {
+  color: #9ca3af;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.600000381469727px;
+  line-height: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 1px;
+  width: 114.42px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .text {
+  color: #9ca3af;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.600000381469727px;
+  line-height: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 114.42px;
+  top: 1px;
+  width: 0px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .strength-city-sc-90210 {
+  color: #9ca3af;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.600000381469727px;
+  line-height: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 25px;
+  width: 175.67px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .container9 {
+  align-self: stretch;
+  flex-shrink: 0;
+  height: 64px;
+  position: relative;
+}
+.gym .frame5 {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 17px;
+  top: 17px;
+  overflow: visible;
+}
+.gym .container10 {
+  padding: 4px 0px 0px 0px;
+  width: 115.44px;
+  height: 64px;
+  position: absolute;
+  left: 78px;
+  top: 0px;
+}
+.gym .heading3 {
+  width: 141px;
+  height: 32px;
+  position: absolute;
+  left: 0px;
+  top: 4px;
+}
+.gym .phone {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20.399999618530273px;
+  line-height: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 187px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .paragraph3 {
+  width: 115.44px;
+  height: 24px;
+  position: absolute;
+  left: 0px;
+  top: 40px;
+}
+.gym ._077-8313530 {
+  color: #9ca3af;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.600000381469727px;
+  line-height: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 1px;
+  width: 115.44px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .container11 {
+  flex-shrink: 0;
+  width: 576px;
+  height: 64px;
+  position: absolute;
+  left: 0px;
+  top: 216px;
+}
+.gym .frame6 {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 17px;
+  top: 17px;
+  overflow: visible;
+}
+.gym .container12 {
+  padding: 4px 0px 0px 0px;
+  width: 232.16px;
+  height: 64px;
+  position: absolute;
+  left: 78px;
+  top: 0px;
+}
+.gym .heading4 {
+  width: 232.16px;
+  height: 32px;
+  position: absolute;
+  left: 0px;
+  top: 4px;
+}
+.gym .email {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20.399999618530273px;
+  line-height: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 116px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .paragraph4 {
+  width: 232.16px;
+  height: 24px;
+  position: absolute;
+  left: 0px;
+  top: 40px;
+}
+.gym .mail {
+  color: #ffffff;
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  opacity: 0.8;
+  position: absolute;
+  left: 0px;
+  top: 1px;
+}
+.gym .container13 {
+  flex-shrink: 0;
+  width: 576px;
+  height: 88px;
+  position: absolute;
+  left: 0px;
+  top: 312px;
+}
+.gym .container14 {
+  background: #1a1a1a;
+  border-radius: 12px;
+  border-style: solid;
+  border-color: rgba(212, 160, 23, 0.1);
+  border-width: 1px;
+  padding: 41px;
+  flex-shrink: 0;
+  width: 576px;
+  height: 608px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .form {
+  width: 494px;
+  height: 497px;
+  position: absolute;
+  left: 41px;
+  top: 41px;
+}
+.gym .container15 {
+  width: 494px;
+  height: 94px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .label {
+  width: 494px;
+  height: 28px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .full-name {
+  color: #ede8d0;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 1.5px;
+  width: 127px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .container16 {
+  width: 494px;
+  height: 58px;
+  position: absolute;
+  left: 0px;
+  top: 36px;
+}
+.gym .input {
+  background: rgba(5, 5, 5, 0.5);
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.1);
+  border-width: 1px;
+  padding: 17px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: center;
+  justify-content: flex-start;
+  width: 494px;
+  height: 58px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .john-doe {
+  color: #cccccc;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  position: relative;
+}
+.gym .container17 {
+  background: #d4a017;
+  width: 100px;
+  height: 2px;
+  position: absolute;
+  left: 247px;
+  top: 56px;
+}
+.gym .container18 {
+  border-radius: 8px;
+  width: 494px;
+  height: 58px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  box-shadow: 0px 0px 0px 0px rgba(255, 255, 255, 1),
+    0px 0px 0px 2px rgba(212, 160, 23, 0.3), 0px 0px 0px 0px rgba(0, 0, 0, 0);
+}
+.gym .container19 {
+  width: 494px;
+  height: 94px;
+  position: absolute;
+  left: 0px;
+  top: 118px;
+}
+.gym .email-address {
+  color: #ede8d0;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 1.5px;
+  width: 149px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .john-example-com {
+  color: #cccccc;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  position: relative;
+}
+.gym .container20 {
+  width: 494px;
+  height: 173px;
+  position: absolute;
+  left: 0px;
+  top: 236px;
+}
+.gym .your-message {
+  color: #ede8d0;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 17px;
+  line-height: 28px;
+  font-weight: 400;
+  position: absolute;
+  left: 0px;
+  top: 1.5px;
+  width: 157px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.gym .container21 {
+  width: 494px;
+  height: 137px;
+  position: absolute;
+  left: 0px;
+  top: 36px;
+}
+.gym .container22 {
+  background: rgba(5, 5, 5, 0.5);
+  border-radius: 8px;
+  border-style: solid;
+  border-color: rgba(255, 255, 255, 0.1);
+  border-width: 1px;
+  padding: 17px;
+  display: flex;
+  flex-direction: row;
+  gap: 0px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 494px;
+  height: 130px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.gym .how-can-we-help-you {
+  color: #cccccc;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  position: relative;
+}
+.gym .container23 {
+  background: #d4a017;
+  width: 100px;
+  height: 2px;
+  position: absolute;
+  left: 247px;
+  top: 129px;
+}
+.gym .container24 {
+  border-radius: 8px;
+  width: 494px;
+  height: 137px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  box-shadow: 0px 0px 0px 0px rgba(255, 255, 255, 1),
+    0px 0px 0px 2px rgba(212, 160, 23, 0.3), 0px 0px 0px 0px rgba(0, 0, 0, 0);
+}
+.gym .button {
+  background: rgba(212, 160, 23, 0.3);
+  border-radius: 12px;
+  padding: 16px 0px 16px 0px;
+  width: 494px;
+  height: 64px;
+  position: absolute;
+  left: 0px;
+  top: 433px;
+  box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0), 0px 0px 0px 0px rgba(0, 0, 0, 0),
+    0px 0px 20px 0px rgba(212, 160, 23, 0.3);
+}
+.gym .send-message {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20.399999618530273px;
+  line-height: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 192.69px;
+  top: 16px;
+  width: 108.61px;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gym .footer {
+  background: var(--neutralsandbackground-neturals-basewhite, #ffffff);
+  opacity: 0.98;
+  padding: 35px 125px 35px 125px;
+  flex-shrink: 0;
+  width: 1971px;
+  height: 658px;
+  position: relative;
+  overflow: hidden;
+}
+.gym .frame-130 {
+  display: flex;
+  flex-direction: row;
+  gap: 263px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 1346px;
+  position: absolute;
+  left: calc(50% - 424.5px);
+  top: 242px;
+}
+.gym .frame-127 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-shrink: 0;
+  width: 306px;
+  height: 114.89px;
+  position: relative;
+}
+.gym .content {
+  color: var(--neutralsandbackground-neturals-neutral-color-1000, #212121);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-18-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-18-font-size, 18px);
+  line-height: var(--body-regular-regular-18-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-18-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-18-font-weight, 400);
+  opacity: 0.8;
+  position: relative;
+}
+.gym .mail2 {
+  color: var(--neutralsandbackground-neturals-neutral-color-1000, #212121);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  opacity: 0.8;
+  position: relative;
+}
+.gym .socials {
+  opacity: 0.8;
+  display: flex;
+  flex-direction: row;
+  gap: 27px;
+  align-items: center;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  position: relative;
+}
+.gym ._001-facebook-logo-button {
+  flex-shrink: 0;
+  width: 8.57px;
+  height: 18.34px;
+  position: relative;
+  overflow: visible;
+}
+.gym ._002-twitter {
+  flex-shrink: 0;
+  width: 19.18px;
+  height: 15.5px;
+  position: relative;
+  overflow: visible;
+}
+.gym ._004-vimeo-social-logo {
+  flex-shrink: 0;
+  width: 20px;
+  height: 19.89px;
+  position: relative;
+  overflow: visible;
+}
+.gym .frame-129 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 101px;
+  position: relative;
+}
+.gym .quick-links {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-18-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-18-font-size, 18px);
+  line-height: var(--body-medium-medium-18-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-18-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-18-font-weight, 500);
+  position: relative;
+  align-self: stretch;
+}
+.gym .frame-128 {
+  opacity: 0.6;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 74px;
+  position: relative;
+}
+.gym .home2 {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .about-us {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .services2 {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .contact2 {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .frame-1302 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex-shrink: 0;
+  width: 101px;
+  position: relative;
+}
+.gym .branches {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-medium-medium-18-font-family,
+    "Rubik-Medium",
+    sans-serif
+  );
+  font-size: var(--body-medium-medium-18-font-size, 18px);
+  line-height: var(--body-medium-medium-18-line-height, 140%);
+  letter-spacing: var(--body-medium-medium-18-letter-spacing, 0.2px);
+  font-weight: var(--body-medium-medium-18-font-weight, 500);
+  position: relative;
+}
+.gym .galle {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .kurunduwaththa {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  width: 135px;
+}
+.gym .kottawa {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .mathara {
+  color: var(--neutralsandbackground-neturals-baseblack, #111111);
+  text-align: left;
+  font-family: var(
+    --body-regular-regular-16-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-16-font-size, 16px);
+  line-height: var(--body-regular-regular-16-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-16-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-16-font-weight, 400);
+  position: relative;
+  align-self: stretch;
+}
+.gym .content2 {
+  color: var(--neutralsandbackground-neturals-neutral-color-1000, #212121);
+  text-align: center;
+  font-family: var(
+    --body-regular-regular-18-font-family,
+    "Rubik-Regular",
+    sans-serif
+  );
+  font-size: var(--body-regular-regular-18-font-size, 18px);
+  line-height: var(--body-regular-regular-18-line-height, 140%);
+  letter-spacing: var(--body-regular-regular-18-letter-spacing, 0.2px);
+  font-weight: var(--body-regular-regular-18-font-weight, 400);
+  opacity: 0.8;
+  position: absolute;
+  left: 451px;
+  top: 582px;
+  width: 1196px;
+  height: 24px;
+}
+.gym .ellipse-13 {
+  border-radius: 50%;
+  width: 449.31px;
+  height: 449.61px;
+  position: absolute;
+  left: 48.66px;
+  top: 53px;
+  transform-origin: 0 0;
+  transform: rotate(6.598deg) scale(1, 1);
+  object-fit: cover;
+}
+
+/* --- Fixed missing Figma CSS --- */
+
+/* Fix overlaps in About Section (Why Choose Us) */
+.gym .frame-300 {
+  flex-wrap: wrap !important;
+  justify-content: space-around !important;
+}
+.gym .frame-281 {
+  max-width: 600px !important;
+}
+.gym .frame-193 {
+  max-width: 100% !important;
+  margin-top: 20px !important;
+}
+
+/* Pricing Section Cards Padding */
+.gym .frame-294, .gym .frame-295, .gym .frame-297 {
+  padding-bottom: 40px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  height: auto !important;
+}
+
+/* Buttons Typography & Layout */
+.gym .frame-293, .gym .frame-2932, .gym .button {
+  display: inline-flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 15px 30px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  width: max-content !important;
+  margin: 0 auto !important;
+  max-width: 90% !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.gym .choose-plan, .gym .send-message {
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  font-size: 16px !important;
+  width: max-content !important;
+  flex-shrink: 0 !important;
+}
+
+/* Pricing Outer Cards Button (Grey with white text to match Figma explicitly) */
+.gym .frame-293 {
+  background-color: #212121 !important;
+  border: none !important;
+}
+.gym .frame-293 .choose-plan {
+  color: #ffffff !important;
+}
+
+/* Middle Pricing Card Highlights */
+.gym .frame-295 {
+  position: relative;
+  z-index: 2;
+  transform: scale(1.05);
+  background-color: #d9a414 !important;
+  border-radius: 16px !important;
+  padding: 20px 20px 40px 20px !important;
+}
+.gym .frame-295 div {
+  color: #000000 !important;
+}
+
+/* Middle Card Button */
+.gym .frame-2932 {
+  background-color: #212121 !important;
+  border: none !important;
+}
+.gym .frame-2932 .choose-plan, .gym .frame-2932 div {
+  color: #ffffff !important;
+}
+
+/* Contact Box Container */
+.gym .form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 25px !important;
+  width: 100% !important;
+  background-color: #151515 !important;
+  padding: 40px !important;
+  border-radius: 12px !important;
+}
+
+/* Contact form SEND MESSAGE button */
+.gym .form > .button {
+  background: linear-gradient(180deg, #A87C1E 0%, #75540a 100%) !important;
+  box-shadow: 0 4px 20px rgba(168, 124, 30, 0.4) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  padding: 15px !important;
+  border-radius: 8px !important;
+  margin-top: 5px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+.gym .form > .button .send-message {
+  color: #ffffff !important;
+  font-weight: 400 !important;
+  white-space: normal !important;
+  text-align: center !important;
+  width: min-content !important;
+  word-spacing: 100vw !important; /* forces space wrap */
+  line-height: 1.5 !important;
+  letter-spacing: 1px !important;
+}
+
+/* Label text */
+.gym .full-name, .gym .email-address, .gym .your-message {
+  color: #B0B0B0 !important;
+  font-size: 11px !important;
+  margin-bottom: 8px !important;
+  display: block !important;
+  letter-spacing: 0.5px !important;
+}
+
+/* Input Containers */
+.gym .container16, .gym .container21 {
+  background-color: #0b0b0b !important;
+  border-radius: 6px !important;
+  border: none !important;
+  padding: 0 !important;
+  height: 45px !important;
+  position: relative !important;
+}
+.gym .container21 {
+  height: 100px !important;
+}
+
+/* Input text padding fix override */
+.gym .input input, .gym .container22 textarea {
+  left: 15px !important;
+  width: calc(100% - 30px) !important;
+  height: 100% !important;
+  color: #ffffff !important;
+}
+.gym .container22 textarea {
+  top: 15px !important;
+  height: calc(100% - 30px) !important;
+}
+
+/* Yellow mini bottom stroke */
+.gym .container16::after, .gym .container21::after {
+  content: "" !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 50px !important;
+  height: 2px !important;
+  background-color: #A87C1E !important;
+  z-index: 12 !important;
+}
+
+/* Hide overlapping svg traces from figma export */
+.gym .container18, .gym .container17, .gym .container23, .gym .container24 {
+  display: none !important;
+}
+
+/* Headings Alignment */
+.gym .heading {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 12px !important;
+  flex-wrap: nowrap !important;
+}
+.gym .get-in, .gym .touch {
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  display: inline-block !important;
+}
+.gym .touch {
+  color: #d9a414 !important;
+}
+.gym .get-in {
+  color: #ffffff !important;
+}
+
+/* Fix Stats block spacing below Hero Section */
+.gym .stats {
+  transform: none !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: space-evenly !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 40px 20px !important;
+  background-color: #0b0b0b !important;
+  gap: 30px !important;
+  position: relative !important;
+  z-index: 10 !important;
+  border-top: 2px solid #1a1a1a !important; /* small separator */
+}
+
+/* Remove crazy upside-down mirror transforms from all text */
+.gym .stats > div,
+.gym .years-of-service, .gym .certified-trainers, .gym .happy-members, .gym .customer-satisfaction,
+.gym ._5, .gym ._10, .gym ._786, .gym ._95 {
+  transform: none !important;
+}
+
+/* Make each stat stack cleanly */
+.gym .frame-103, .gym .frame-104, .gym .frame-105, .gym .frame-106 {
+  flex-direction: column-reverse !important; /* Number on top */
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+.gym ._5, .gym ._10, .gym ._786, .gym ._95 {
+  font-size: 40px !important;
+  margin: 0 !important;
+  font-weight: bold !important;
+}
+
+/* Ensure next section has proper breathing room */
+.gym .about-section {
+  padding-top: 60px !important;
+}
